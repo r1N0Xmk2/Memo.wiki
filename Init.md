@@ -7,6 +7,16 @@ sslocal -c ~/tradesparq/memo/efmoe.json
 https://github.com/shadowsocks/shadowsocks/wiki/Using-Shadowsocks-with-Command-Line-Tools
 ```
 
+## shadowsocks docker 
+```
+
+myss:
+  image: vimagick/shadowsocks-libev
+  command: ss-local -s [ss-ip] -p [ss-port] -b 0.0.0.0 -l 2080 -k [pw] -m [encryption]
+  ports:
+    - "2080:2080"
+  restart: always
+```
 ##Install Github
 ```
 sudo apt-get install git
